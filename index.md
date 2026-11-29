@@ -5,7 +5,7 @@ layout: default
 
 <img class="profile-picture" src="profile-picture.jpeg">
 
-I am a CS **Ph.D. student** at [EPFL](https://epfl.ch) advised by prof.[Antoine Bosselut](https://atcbosselut.github.io/) at the [NLP lab](https://nlp.epfl.ch) and a Visiting Researcher at the [Università della Svizzera italiana](https://usi-nlp.github.io) supervised by prof.[Lonneke van der Plas](https://sites.google.com/site/lonnekenlp/). Currently, I am working as a **Student Researcher** in the Discovery team at Google DeepMind (London).
+I am a CS **Ph.D. student** at [EPFL](https://epfl.ch) advised by Prof.[Antoine Bosselut](https://atcbosselut.github.io/) at the [NLP lab](https://nlp.epfl.ch) and a Visiting Researcher at the [Università della Svizzera italiana](https://usi-nlp.github.io) supervised by Prof.[Lonneke van der Plas](https://sites.google.com/site/lonnekenlp/). Currently, I am working as a **Student Researcher** in the Discovery team at Google DeepMind (London).
 
 Previously, I completed my MSc. in Data Science at EPFL where I did research on commonsense and causal reasoning. In the past, I have been a software/ML engineer, co-founder/entrepreneur and have 5+ years of experience in areas ranging from semiconductors to AI. I am also a proud University of Waterloo alumnus where I finished my Bachelor's in Computer Science with distinction.
 
@@ -201,7 +201,7 @@ My interests broadly lie within the nature of **robust artificial intelligence, 
 ---
 
 ## <span class="section-bar"></span> Hobbies {#hobbies}
-In my free time, I like to [read](https://www.goodreads.com/user/show/34889251-mete-ismayil), [bike](https://www.strava.com/athletes/33241990), [play piano and dombra](https://youtube.com/playlist?list=PLWgqALhmmentLA30W40VUV6HXOHH0n6z-) and watch (usually long) [international arthouse films](https://mete.is/kinoman).
+In my free time, I like to [read](https://www.goodreads.com/user/show/34889251-mete-ismayil), [bike](https://www.strava.com/athletes/33241990), [play piano and dombra](https://youtube.com/playlist?list=PLWgqALhmmentLA30W40VUV6HXOHH0n6z-) and [watch films](https://mete.is/kinoman) (especially [arthouse films](https://www.mete.is/kinoman/#list=arthouse)).
 
 ---
 
