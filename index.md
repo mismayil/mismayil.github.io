@@ -5,7 +5,7 @@ layout: default
 
 <img class="profile-picture" src="profile-picture.jpeg">
 
-I am a CS **Ph.D. student** at [EPFL](https://epfl.ch) advised by Prof.[Antoine Bosselut](https://atcbosselut.github.io/) at the [NLP lab](https://nlp.epfl.ch) and a Visiting Researcher at the [Università della Svizzera italiana](https://usi-nlp.github.io) supervised by Prof.[Lonneke van der Plas](https://sites.google.com/site/lonnekenlp/). Currently, I am working as a **Student Researcher** in the Discovery team at Google DeepMind (London).
+I am a CS **Ph.D. student** at [EPFL](https://epfl.ch) advised by Prof.[Antoine Bosselut](https://atcbosselut.github.io/) at the [NLP lab](https://nlp.epfl.ch) and a Visiting Researcher at the [Università della Svizzera italiana](https://usi-nlp.github.io) supervised by Prof.[Lonneke van der Plas](https://sites.google.com/site/lonnekenlp/).
 
 Previously, I completed my MSc. in Data Science at EPFL where I did research on commonsense and causal reasoning. In the past, I have been a software/ML engineer, co-founder/entrepreneur and have 5+ years of experience in areas ranging from semiconductors to AI. I am also a proud University of Waterloo alumnus where I finished my Bachelor's in Computer Science with distinction.
 
@@ -131,8 +131,8 @@ My interests broadly lie within the nature of **robust artificial intelligence, 
 
 ## <span class="section-bar"></span> Research Experience {#research-experience}
 
-1. **Student Researcher**. Google DeepMind. London, UK. <span class="dates">Jul 2026 - Present.</span>
-1. **Research Intern**. Microsoft Research. Cambridge, UK. <span class="dates">Apr 2026 - Jun 2026.</span>
+1. **Student Researcher**. Google DeepMind. London, UK. <span class="dates">Jul - Dec 2026.</span>
+1. **Research Intern**. Microsoft Research. Cambridge, UK. <span class="dates">Apr - Jun 2026.</span>
 1. **Visiting Research Student**. Università della Svizzera italiana. Lugano, Switzerland. <span class="dates">Mar 2025 - Present.</span>
 1. **Research Assistant**. Idiap Research Institute. Martigny, Switzerland. <span class="dates">Sep 2023 - Feb 2025.</span>
 1. **Research Assistant**. [Artificial Intelligence Lab](https://lia.epfl.ch/). EPFL. <span class="dates">Fall 2022.</span>
@@ -170,7 +170,7 @@ My interests broadly lie within the nature of **robust artificial intelligence, 
 
 ## <span class="section-bar"></span> Service {#service}
 
-1. **Reviewer**. COLM (2026), ICML Human-AI Co-creativity Workshop (2026), ACL ARR, SEM (Apr 2024), EACL (SRW Jan 2024, 2026), Journal of Creative Behaviour (Feb 2026).
+1. **Reviewer**. COLM (2026), ICML Human-AI Co-creativity Workshop (2026), ACL ARR, SEM (Apr 2024), EACL (SRW Jan 2024, 2026, 2027), Journal of Creative Behaviour (Feb 2026).
 1. **Volunteer**. Perspectives on AI Symposiums. IDIAP. <span class="dates">Feb 2024.</span>
 
 ---
